@@ -1,0 +1,6 @@
+com\example\hiring\config\AppProperties.class
+com\example\hiring\model\FinalQueryRequest.class
+com\example\hiring\service\StartupRunner.class
+com\example\hiring\model\GenerateWebhookRequest.class
+com\example\hiring\HiringApplication.class
+com\example\hiring\model\GenerateWebhookResponse.class
